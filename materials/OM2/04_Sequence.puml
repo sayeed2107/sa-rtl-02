@@ -1,0 +1,35 @@
+@startuml
+title Семейное списание на подключенной кассе
+hide footbox
+skinparam responseMessageBelowArrow false
+skinparam sequenceMessageAlign center
+skinparam maxMessageSize 290
+actor "Иван" as u
+participant "Касса / POS" as pos
+participant "Бэкенд лояльности" as api
+database "База лояльности" as db
+u -> pos : [manual] Запросить списание 500 бонусов
+pos -> api : [sync] Резерв: op_id, buyer_id, sale_ref, amount
+api -> db : [sync SQL] Начать транзакцию: проверить права, заблокировать партии
+alt Бонусов недостаточно
+db --> api : [sync SQL] Зафиксировать отказ: резерв не создан
+api --> pos : [sync] INSUFFICIENT, доступная сумма
+pos --> u : [manual] Выбрать меньшую сумму или оплатить без бонусов
+else 500 бонусов доступны
+api -> db : [sync SQL] В той же транзакции: резерв 400 + 100, источники, аудит
+db --> api : [sync SQL] RESERVED, expires_at
+api --> pos : [sync] op_id, RESERVED, expires_at
+pos -> api : [sync] При подтверждении покупки: подтвердить op_id
+api -> db : [sync SQL] Проверить резерв и права; провести списание и аудит один раз
+db --> api : [sync SQL] COMMITTED: 500
+alt Касса получила ответ
+api --> pos : [sync] op_id, COMMITTED, списано 500
+else Ответ потерялся
+pos -> api : [sync] Запросить статус по тому же op_id
+api -> db : [sync SQL] Найти сохраненный результат по op_id
+db --> api : [sync SQL] COMMITTED: 500
+api --> pos : [sync] Вернуть сохраненный статус и сумму
+end
+pos --> u : [manual] Показать итог покупки: списано 500
+end
+@enduml

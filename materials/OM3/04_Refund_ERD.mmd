@@ -1,0 +1,8 @@
+erDiagram
+    BONUS_ACCOUNT ||--o{ BONUS_LOT : owns
+    BONUS_ACCOUNT ||--o{ REDEMPTION : buys
+    REDEMPTION ||--o{ REDEMPTION_PART : uses
+    BONUS_LOT ||--o{ REDEMPTION_PART : funds
+    REDEMPTION ||--o{ REFUND : has
+    REFUND ||--|{ REFUND_PART : splits
+    REDEMPTION_PART ||--o{ REFUND_PART : restores

@@ -1,0 +1,6 @@
+stateDiagram-v2
+    [*] --> RESERVED: Хватает бонусов
+    [*] --> INSUFFICIENT: Не хватает
+    RESERVED --> COMMITTED: Успели подтвердить
+    RESERVED --> CANCELLED: Отмена или выход
+    RESERVED --> EXPIRED: Прошло 120 секунд

@@ -1,0 +1,110 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" type="device">
+  <diagram name="Кто обращается к платформе лояльности" id="01_Context">
+    <mxGraphModel grid="1" gridSize="10" page="1" pageScale="1" pageWidth="1120" pageHeight="564" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="3" parent="1" value="RTL-02   /   ОМ3      01     •     Джабраилов Саид" style="rounded=0;arcSize=10;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=17;fontColor=#146A67;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="26" y="12" width="1080" height="26" as="geometry" />
+        </mxCell>
+        <mxCell id="4" parent="1" value="Кто обращается к платформе лояльности" style="rounded=0;arcSize=10;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=32;fontColor=#183745;fontStyle=1;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="26" y="39" width="1080" height="48" as="geometry" />
+        </mxCell>
+        <mxCell id="5" parent="1" value="Кассир" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#EAF1F6;strokeColor=#466371;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=20;fontColor=#183745;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="24" y="108" width="176" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="6" parent="1" value="" style="edgeStyle=none;rounded=0;strokeColor=#466371;strokeWidth=2;endArrow=block;endFill=1;dashed=0;" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="142" as="sourcePoint" />
+            <mxPoint x="260" y="142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7" parent="1" value="Экран кассы" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#466371;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=20;fontColor=#183745;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="260" y="108" width="224" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="8" parent="1" value="" style="edgeStyle=none;rounded=0;strokeColor=#146A67;strokeWidth=2;endArrow=block;endFill=1;dashed=0;" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="484" y="142" as="sourcePoint" />
+            <mxPoint x="708" y="142" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9" parent="1" value="Сумма и статус" style="rounded=0;arcSize=10;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=19;fontColor=#146A67;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="490" y="110" width="208" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="10" parent="1" value="Иван или Аня" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#EAF1F6;strokeColor=#466371;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=20;fontColor=#183745;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="24" y="218" width="176" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="11" parent="1" value="" style="edgeStyle=none;rounded=0;strokeColor=#466371;strokeWidth=2;endArrow=block;endFill=1;dashed=0;" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="252" as="sourcePoint" />
+            <mxPoint x="260" y="252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="12" parent="1" value="Мои бонусы" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#466371;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=20;fontColor=#183745;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="260" y="218" width="224" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="13" parent="1" value="" style="edgeStyle=none;rounded=0;strokeColor=#146A67;strokeWidth=2;endArrow=block;endFill=1;dashed=0;" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="484" y="252" as="sourcePoint" />
+            <mxPoint x="708" y="252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="14" parent="1" value="Свои движения" style="rounded=0;arcSize=10;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=19;fontColor=#146A67;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="490" y="220" width="208" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="15" parent="1" value="Оператор" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#EAF1F6;strokeColor=#466371;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=20;fontColor=#183745;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="24" y="328" width="176" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="16" parent="1" value="" style="edgeStyle=none;rounded=0;strokeColor=#466371;strokeWidth=2;endArrow=block;endFill=1;dashed=0;" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="200" y="362" as="sourcePoint" />
+            <mxPoint x="260" y="362" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="17" parent="1" value="Обращение K-17" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFFFFF;strokeColor=#466371;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=20;fontColor=#183745;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="260" y="328" width="224" height="68" as="geometry" />
+        </mxCell>
+        <mxCell id="18" parent="1" value="" style="edgeStyle=none;rounded=0;strokeColor=#146A67;strokeWidth=2;endArrow=block;endFill=1;dashed=0;" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="484" y="362" as="sourcePoint" />
+            <mxPoint x="708" y="362" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="19" parent="1" value="Разбор операции" style="rounded=0;arcSize=10;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=19;fontColor=#146A67;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="490" y="330" width="208" height="27" as="geometry" />
+        </mxCell>
+        <mxCell id="20" parent="1" value="Бэкенд&#10;лояльности" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#146A67;strokeColor=#146A67;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=22;fontColor=#FFFFFF;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="708" y="108" width="200" height="288" as="geometry" />
+        </mxCell>
+        <mxCell id="21" parent="1" value="База&#10;лояльности" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#E6F3F0;strokeColor=#146A67;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=19;fontColor=#183745;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="958" y="192" width="140" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="22" parent="1" value="" style="edgeStyle=none;rounded=0;strokeColor=#466371;strokeWidth=2;endArrow=block;endFill=1;dashed=0;" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="908" y="252" as="sourcePoint" />
+            <mxPoint x="958" y="252" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="23" parent="1" value="Сценарии демо" style="rounded=1;arcSize=10;whiteSpace=wrap;html=0;fillColor=#FFF2DF;strokeColor=#8B5120;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=20;fontColor=#8B5120;fontStyle=1;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="260" y="442" width="224" height="64" as="geometry" />
+        </mxCell>
+        <mxCell id="24" parent="1" value="" style="edgeStyle=none;rounded=0;strokeColor=#8B5120;strokeWidth=2;endArrow=block;endFill=1;dashed=0;" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="484" y="474" as="sourcePoint" />
+            <mxPoint x="808" y="396" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="808" y="474" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="25" parent="1" value="Выход, закрытие, возврат" style="rounded=0;arcSize=10;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=19;fontColor=#8B5120;fontStyle=0;align=center;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="488" y="439" width="312" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="26" parent="1" value="Касса не получает личные остатки. Проверку прав и запись операций выполняет сервер." style="rounded=0;arcSize=10;whiteSpace=wrap;html=0;fillColor=none;strokeColor=none;strokeWidth=1.6;fontFamily=DejaVu Sans;fontSize=20;fontColor=#466371;fontStyle=0;align=left;verticalAlign=middle;spacing=0;spacingLeft=0;" vertex="1">
+          <mxGeometry x="25" y="517" width="1070" height="35" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
